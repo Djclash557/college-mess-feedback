@@ -86,13 +86,7 @@ npm install
 npm run dev
 ```
 
-## 🔐 Admin Access
 
-- **URL**: `/admin-login`
-- **Username**: `admin`
-- **Password**: `admin123`
-
-⚠️ **Important**: Change these credentials before production deployment!
 
 ## 📱 Usage
 
@@ -119,15 +113,6 @@ npm run dev
 ### Files
 - `GET /uploads/:filename` - Serve uploaded images
 
-## 🚀 Deployment
-
-See [DEPLOYMENT_GUIDE.md](./DEPLOYMENT_GUIDE.md) for detailed production deployment instructions.
-
-### Quick Deploy
-1. **Backend**: Deploy to Vercel, Heroku, or Railway
-2. **Frontend**: Deploy to Vercel, Netlify, or GitHub Pages
-3. **Database**: MongoDB Atlas (already configured)
-4. **Environment Variables**: Set production URLs
 
 ## 🔒 Security Features
 
