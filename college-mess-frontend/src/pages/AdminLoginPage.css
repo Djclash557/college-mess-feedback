@@ -1,0 +1,104 @@
+/* AdminLoginPage.css */
+
+:root {
+    --primary-bg: #f7fafc;
+    --primary-text: #1a202c;
+    --accent: #2563eb;
+    --button-bg: #2563eb;
+    --button-hover: #1d4ed8;
+    --menu-bg: #fff;
+}
+
+body.dark-mode {
+    --primary-bg: #181a1b;
+    --primary-text: #f1f5f9;
+    --accent: #60a5fa;
+    --button-bg: #60a5fa;
+    --button-hover: #2563eb;
+    --menu-bg: #23272f;
+}
+
+.admin-login-container {
+    width: 100vw;
+    height: 100vh;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #e0e7ff 0%, #f7fafc 100%);
+}
+
+.admin-login-form {
+    background: var(--menu-bg);
+    padding: 48px 36px;
+    border-radius: 18px;
+    box-shadow: 0 8px 32px rgba(49, 130, 206, 0.10), 0 1.5px 8px rgba(49, 130, 206, 0.06);
+    min-width: 320px;
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    font-size: 1.25rem;
+}
+
+.admin-login-form h2 {
+    color: var(--accent);
+    margin-bottom: 24px;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.admin-login-form input[type="text"],
+.admin-login-form input[type="password"] {
+    width: 100%;
+    padding: 16px 14px;
+    border-radius: 8px;
+    border: 1.5px solid #a0aec0;
+    margin-bottom: 18px;
+    font-size: 1.18rem;
+    background: #fff;
+    color: var(--primary-text);
+    transition: border 0.2s, box-shadow 0.2s;
+    box-shadow: 0 1.5px 6px rgba(49, 130, 206, 0.04);
+}
+
+body.dark-mode .admin-login-form input[type="text"],
+body.dark-mode .admin-login-form input[type="password"] {
+    background: #23272f;
+    color: #f1f5f9;
+    border: 1.5px solid #4a5568;
+}
+
+.admin-login-form input[type="text"]:focus,
+.admin-login-form input[type="password"]:focus {
+    border: 2px solid var(--accent);
+    box-shadow: 0 0 0 2px #a5b4fc44;
+    outline: none;
+}
+
+.admin-login-form button[type="submit"] {
+    width: 100%;
+    padding: 18px 0;
+    background: linear-gradient(90deg, #2563eb 0%, #60a5fa 100%);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.22rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(49, 130, 206, 0.12);
+    transition: background 0.2s, box-shadow 0.2s, transform 0.2s;
+    margin-bottom: 8px;
+}
+
+.admin-login-form button[type="submit"]:hover {
+    background: linear-gradient(90deg, #174ea6 0%, #2563eb 100%);
+    box-shadow: 0 8px 32px rgba(49, 130, 206, 0.18);
+    transform: translateY(-2px) scale(1.04);
+}
+
+.admin-login-error {
+    color: #c53030;
+    margin-bottom: 16px;
+    font-size: 1.08rem;
+    font-weight: 600;
+}
